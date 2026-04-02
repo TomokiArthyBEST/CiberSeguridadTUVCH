@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIBER SEGURIDAD UTVCH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="matrixCanvas"></canvas>
+
+    <div class="main-container">
+        <header>
+            <div class="logo">UNIVERSIDAD TECNOLÓGICA DE CHALCO</div>
+            <h1>REPOSITORIO DE CIBERSEGURIDAD</h1>
+        </header>
+
+        <section class="cyber-card">
+            <h1 class="section-title">01. Introducción</h1>
+            
+            <h2>¿Qué es el phishing?</h2>
+            <p>El phishing es un tipo de fraude que utiliza engaños para hacer que una persona entregue información personal, como contraseñas, datos bancarios o accesos a cuentas, con el fin de obtener dinero o algún beneficio.</p>
+
+            <h2>¿Por qué es peligroso hoy en día?</h2>
+            <p>El phishing es peligroso porque permite el robo de datos personales. Cuando una persona cae en el engaño, le da acceso al atacante, quien puede vulnerar su seguridad y obtener información importante como contraseñas, cuentas bancarias o identificaciones. Esto puede provocar robo de dinero, acceso a cuentas personales y suplantación de identidad.</p>
+
+            <h2>¿Para qué sirve realmente?</h2>
+            <p>Los atacantes lo utilizan para obtener datos como contraseñas, cuentas bancarias o accesos a sistemas. Con esta información, pueden robar dinero, entrar a cuentas, cometer fraudes o suplantar la identidad de la víctima.</p>
+
+            <h2>¿Tiene usos "Buenos"?</h2>
+            <p>El phishing no tiene usos buenos como tal. Sin embargo, se estudia de forma ética en áreas como la ciberseguridad para realizar pruebas de seguridad (pentesting) y simulaciones, con el objetivo de entrenar a las personas.</p>
+
+            <button class="cyber-btn" onclick="goToSection('proceso')">¿Cómo funciona el Phishing?</button>
+        </section>
+
+        <section id="proceso" class="cyber-card">
+            <h1 class="section-title">02. El Proceso de Phishing</h1>
+            <p class="subtitle">El proceso implica cinco etapas principales:</p>
+
+            <div class="grid-steps">
+                <div class="step">
+                    <h3>ETAPA 1: Planificación</h3>
+                    <p>El atacante selecciona a la víctima y recopila información. Prepara correos o páginas web fraudulentas.</p>
+                </div>
+                <div class="step">
+                    <h3>ETAPA 2: Ataque</h3>
+                    <p>Se ejecuta el ataque enviando correos falsos que generan urgencia e incluyen enlaces maliciosos.</p>
+                </div>
+                <div class="step">
+                    <h3>ETAPA 3: Compromiso</h3>
+                    <p>La víctima interactúa con el enlace. Esto puede provocar la instalación de malware o redirección.</p>
+                </div>
+                <div class="step">
+                    <h3>ETAPA 4: Recopilación</h3>
+                    <p>El atacante obtiene información sensible como contraseñas o datos bancarios.</p>
+                </div>
+                <div class="step">
+                    <h3>ETAPA 5: Encubrimiento</h3>
+                    <p>El atacante elimina evidencias del ataque y evalúa su efectividad para futuros intentos.</p>
+                </div>
+            </div>
+
+            <button class="cyber-btn" onclick="goToSection('herramientas')">Herramientas Relacionadas </button>
+        </section>
+
+        <section id="herramientas" class="cyber-card">
+            <h1 class="section-title">03. Sistema Operativo y Herramientas</h1>
+            <h2>Sistema Operativo que usaremos</h2>
+            <p>Kali Linux S.O para ciberseguridad, creado por Offensive Security, usado para Hacking Ético.</p>
+
+            <button class="cyber-btn" onclick="goToSection('tools-detail')">Quiero saber sobre Metasploit y Wireshark </button>
+
+            <div id="tools-detail" class="hidden-section">
+                <h3>Metasploit</h3>
+                <p>Es una herramienta que se utiliza para encontrar y explotar vulnerabilidades. Incluye Exploits, Payloads y herramientas de escaneo.</p>
+
+                <h3>Wireshark</h3>
+                <p>Permite capturar y analizar el tráfico de una red en tiempo real. Sirve para monitorear y diagnosticar redes.</p>
+
+                <h3>Zphisher</h3>
+                <p>Se usa dentro de la terminal de Kali para crear páginas de clonación falsas de manera automatizada.</p>
+            </div>
+
+            <button class="cyber-btn" onclick="goToSection('historia')">¿Quieres conocer sobre la Historia del primer malware? </button>
+        </section>
+
+        <section id="historia" class="cyber-card">
+            <h1 class="section-title">04. El Primer Virus: CREEPER</h1>
+            <p>Fue creado en el año de 1971 por Bob Thomas.</p>
+            
+            <div class="image-box">
+                <img src="./imagenes/Bob_Thomas,_1963.jpg" alt="Bob Thomas">
+            </div>
+
+            <p>Este virus no era dañino, de hecho era prácticamente inofensivo, solo era molesto puesto que te ponía en la pantalla "I´M THE CREEPER: CATCH ME IF YOU CAN!"</p>
+            
+            <div class="image-box">
+                <img src="./imagenes/CreeperWorm.jpg" alt="Creeper Worm">
+            </div>
+
+            <p>De ahí se creó su antivirus que le llamaron "REAPER", el cual consistía en perseguir al virus hasta neutralizarlo.</p>
+            <p><strong>De aquí pasamos a las evoluciones como lo fue ILOVEYOU que robaba información o WannaCry que secuestraba archivos.</strong></p>
+        </section>
+
+        <section class="cyber-card">
+            <h1 class="section-title">05. Tipos de Ataques Importantes</h1>
+            
+            <div class="attack-box">
+                <h3>DDoS (Denegación de Servicio)</h3>
+                <p>Saturar un servidor con tráfico falso usando botnets para dejarlo fuera de servicio.</p>
+            </div>
+
+            <div class="attack-box">
+                <h3>Ransomware</h3>
+                <p>Cifra los archivos de una empresa o persona y exige un pago (rescate) para devolver el acceso.</p>
+            </div>
+
+            <div class="attack-box">
+                <h3>Gusano</h3>
+                <p>Se replica y se propaga automáticamente por las redes sin intervención del usuario.</p>
+            </div>
+
+            <div class="attack-box">
+                <h3>Spyware</h3>
+                <p>Espía al usuario de forma oculta para robar datos bancarios y contraseñas.</p>
+            </div>
+        </section>
+
+        <section class="cyber-card">
+            <h1 class="section-title">06. Categorías de Virus y Malware</h1>
+            
+            <div class="grid-steps">
+                <div>
+                    <h3>De Archivo</h3>
+                    <p>Se adhieren a programas. Pueden ser residentes, de sobreescritura o polimórficos.</p>
+                </div>
+                <div>
+                    <h3>De Arranque</h3>
+                    <p>Infectan el inicio del disco (MBR). Se ejecutan antes del Sistema Operativo.</p>
+                </div>
+                <div>
+                    <h3>Macro</h3>
+                    <p>Se esconden en documentos de Office (Word, Excel) y se ejecutan al abrirlos.</p>
+                </div>
+            </div>
+
+            <hr class="cyber-hr">
+
+            <h3>Otros tipos de Malware:</h3>
+            <p><strong>Troyano:</strong> Se disfraza de software legítimo.<br>
+            <strong>Adware:</strong> Muestra publicidad intrusiva y no deseada.</p>
+        </section>
+
+        <section class="cyber-card">
+            <h1 class="section-title">07. Blindaje y Conclusión</h1>
+            
+            <div class="alert-box">
+                <h2>¿Cómo prevenirlo?</h2>
+                <ul>
+                    <li>No dar clic en links sospechosos</li>
+                    <li>Revisar URLs</li>
+                    <li>Activar verificación en 2 pasos</li>
+                    <li>No compartir datos sensibles</li>
+                </ul>
+                <p class="quote">"El MEJOR ANTI-VIRUS es y serás siempre TÚ"</p>
+            </div>
+
+            <h2>Conclusión</h2>
+            <p>La ciberseguridad no es opcional, es una necesidad, y el usuario siempre será la primera y más importante línea de defensa.</p>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

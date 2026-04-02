@@ -1,0 +1,178 @@
+/* Importar fuente digital */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
+
+:root {
+    --bg-color: #0d0d0d;
+    --neon-green: #00ff41;
+    --dark-green: #003b00;
+    --text-white: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-white);
+    font-family: 'Fira+Code', monospace;
+    overflow-x: hidden;
+}
+
+/* Canvas para la lluvia Matrix */
+#matrixCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.15; /* Sutil para no estorbar la lectura */
+}
+
+.main-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Encabezado */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid var(--neon-green);
+    padding-bottom: 20px;
+}
+
+.logo {
+    font-size: 1.2rem;
+    color: var(--neon-green);
+    text-shadow: 0 0 5px var(--neon-green);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+
+/* Tarjetas de Contenido */
+.cyber-card {
+    background: rgba(13, 13, 13, 0.9);
+    border: 1px solid var(--dark-green);
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px rgba(0, 255, 65, 0.05);
+    transition: all 0.3s ease;
+}
+
+.cyber-card:hover {
+    border-color: var(--neon-green);
+    box-shadow: 0 0 20px rgba(0, 255, 65, 0.15);
+}
+
+.section-title {
+    color: var(--neon-green);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: var(--neon-green);
+    font-size: 1.3rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #00bcff; /* Un toque celeste para variar subtemas */
+    margin-top: 15px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #cccccc;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #888;
+}
+
+/* Botones estilo Terminal */
+.cyber-btn {
+    background: transparent;
+    color: var(--neon-green);
+    border: 1px solid var(--neon-green);
+    padding: 12px 20px;
+    font-family: 'Fira Code', monospace;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px 0;
+    display: inline-block;
+    transition: all 0.2s ease;
+}
+
+.cyber-btn:hover {
+    background: var(--neon-green);
+    color: var(--bg-color);
+    box-shadow: 0 0 15px var(--neon-green);
+}
+
+/* Grid para etapas */
+.grid-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.grid-steps div {
+    border: 1px dashed var(--dark-green);
+    padding: 15px;
+}
+
+/* Cajas especiales */
+.attack-box, .alert-box {
+    border-left: 4px solid var(--neon-green);
+    background: #141414;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.alert-box {
+    border-color: #ff0055; /* Color de alerta */
+}
+
+.quote {
+    font-size: 1.2rem;
+    color: var(--neon-green);
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Imágenes */
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--dark-green);
+    display: block;
+    margin: 15px auto;
+}
+
+.hidden-section {
+    display: none; /* Se activa con JS */
+    border-top: 1px solid var(--dark-green);
+    padding-top: 15px;
+}
+
+.cyber-hr {
+    border: 0;
+    height: 1px;
+    background: var(--dark-green);
+    margin: 20px 0;
+}
