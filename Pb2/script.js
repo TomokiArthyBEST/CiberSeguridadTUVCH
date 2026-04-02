@@ -1,4 +1,3 @@
-// 1. EFECTO LLUVIA MATRIX
 const canvas = document.getElementById('matrixCanvas');
 const ctx = canvas.getContext('2d');
 
@@ -35,7 +34,6 @@ const drawMatrix = () => {
     }
 };
 
-// Ajustar tamaño del canvas si el usuario cambia el tamaño de la ventana
 window.addEventListener('resize', () => {
     canvas.width = window.innerWidth;
     canvas.height = window.innerHeight;
@@ -44,15 +42,17 @@ window.addEventListener('resize', () => {
 setInterval(drawMatrix, 30);
 
 
-// 2. SISTEMA DE NAVEGACIÓN Y APARICIÓN DE TEXTO
 function goToSection(sectionId) {
     const target = document.getElementById(sectionId);
     
-    // Si es la sección oculta de herramientas, la mostramos
     if (sectionId === 'tools-detail') {
         target.style.display = 'block';
     }
     
-    // Desplazamiento suave (smooth scroll)
+    target.scrollIntoView({ behavior: 'smooth' });
+}
+        target.style.display = 'block';
+    }
+
     target.scrollIntoView({ behavior: 'smooth' });
 }
