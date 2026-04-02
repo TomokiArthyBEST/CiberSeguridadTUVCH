@@ -1,4 +1,3 @@
-/* Importar fuente digital */
 @import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap');
 
 :root {
@@ -21,7 +20,6 @@ body {
     overflow-x: hidden;
 }
 
-/* Canvas para la lluvia Matrix */
 #matrixCanvas {
     position: fixed;
     top: 0;
@@ -29,7 +27,7 @@ body {
     width: 100%;
     height: 100%;
     z-index: -1;
-    opacity: 0.15; /* Sutil para no estorbar la lectura */
+    opacity: 0.15;
 }
 
 .main-container {
@@ -38,7 +36,6 @@ body {
     padding: 20px;
 }
 
-/* Encabezado */
 header {
     text-align: center;
     margin-bottom: 40px;
@@ -57,7 +54,6 @@ header h1 {
     margin-top: 10px;
 }
 
-/* Tarjetas de Contenido */
 .cyber-card {
     background: rgba(13, 13, 13, 0.9);
     border: 1px solid var(--dark-green);
@@ -87,7 +83,7 @@ h2 {
 }
 
 h3 {
-    color: #00bcff; /* Un toque celeste para variar subtemas */
+    color: #00bcff; 
     margin-top: 15px;
 }
 
@@ -102,7 +98,6 @@ p {
     color: #888;
 }
 
-/* Botones estilo Terminal */
 .cyber-btn {
     background: transparent;
     color: var(--neon-green);
@@ -122,7 +117,6 @@ p {
     box-shadow: 0 0 15px var(--neon-green);
 }
 
-/* Grid para etapas */
 .grid-steps {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -135,7 +129,6 @@ p {
     padding: 15px;
 }
 
-/* Cajas especiales */
 .attack-box, .alert-box {
     border-left: 4px solid var(--neon-green);
     background: #141414;
@@ -144,7 +137,7 @@ p {
 }
 
 .alert-box {
-    border-color: #ff0055; /* Color de alerta */
+    border-color: #ff0055;
 }
 
 .quote {
@@ -155,7 +148,6 @@ p {
     font-weight: bold;
 }
 
-/* Imágenes */
 .image-box img {
     max-width: 100%;
     height: auto;
@@ -165,7 +157,19 @@ p {
 }
 
 .hidden-section {
-    display: none; /* Se activa con JS */
+    display: none;
+    border-top: 1px solid var(--dark-green);
+    padding-top: 15px;
+}
+
+.cyber-hr {
+    border: 0;
+    height: 1px;
+    background: var(--dark-green);
+    margin: 20px 0;
+}
+.hidden-section {
+    display: none;
     border-top: 1px solid var(--dark-green);
     padding-top: 15px;
 }
